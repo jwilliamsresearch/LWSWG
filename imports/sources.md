@@ -5,6 +5,6 @@ Bootswatch v5.3.3 (its Google Fonts import removed) - https://bootswatch.com/ - 
 
 Phosphor Icons v2.1.1 - https://phosphoricons.com/ - MIT License - https://github.com/phosphor-icons/core/blob/main/LICENSE
 
-Jameswil Sans and Jameswil Mono - https://jameswil.com/ - Copyright James Williams
+Hanken Grotesk and JetBrains Mono - https://fonts.google.com/ - SIL Open Font License 1.1
 
 Vanilla Version 1.8.1 - https://micku7zu.github.io/vanilla-tilt.js/ - MIT License - https://github.com/micku7zu/vanilla-tilt.js/blob/master/LICENSE

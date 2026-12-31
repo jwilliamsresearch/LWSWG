@@ -24,7 +24,7 @@
     --nav-height: 72px;
 
     --bs-body-color: var(--text);
-    --bs-body-font-family: "Jameswil Sans", system-ui, sans-serif;
+    --bs-body-font-family: "Hanken Grotesk", system-ui, sans-serif;
     --bs-heading-color: var(--ink);
     --bs-link-color-rgb: 29, 107, 79;
     --bs-link-hover-color-rgb: 20, 56, 47;
@@ -48,7 +48,7 @@ body {
 }
 
 h1, h2, h3, h4, h5, h6 {
-    font-family: "Jameswil Sans", system-ui, sans-serif;
+    font-family: "Hanken Grotesk", system-ui, sans-serif;
     font-weight: 700;
     line-height: 1.2;
     text-wrap: balance;
@@ -275,7 +275,7 @@ main .alert-link { color: var(--ink); }
 
 /* Code samples */
 main pre { max-width: 100%; margin: 1.25rem 0; padding: 1.25rem; overflow-x: auto; border-radius: 16px; background: var(--green-dark); color: #e9f5ef; font-size: .9rem; line-height: 1.55; }
-main code { font-family: "Jameswil Mono", ui-monospace, monospace; }
+main code { font-family: "JetBrains Mono", ui-monospace, monospace; }
 main pre code { color: inherit; }
 main .card-body > :is(p, ul, ol) + h3 { margin-top: 1.75rem; }
 main [id] { scroll-margin-top: 1rem; }

@@ -2,7 +2,7 @@
 
 # Leisure Walking Systems Working Group (LWSWG)
 
-> **Final version.** This project is complete and had its final update in December 2026. It was made during a role at the University of Nottingham that has now ended, so it is no longer updated or supported.
+> **Final version.** The project was completed in January 2025. James Williams came back to tidy up the website in December 2026, before support ended. It was made during a role at the University of Nottingham that has now ended, so it is no longer updated or supported.
 
 **Website: [jameswil.com/lwswg](https://jameswil.com/lwswg/)**
 

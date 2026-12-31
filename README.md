@@ -1,13 +1,21 @@
-![Leisure Walking Systems Working Group Logo with acronym of LWSWG.](docs/images/lwswg-2.png)
+<p align="center"><img src="images/impact/website-2026.webp" alt="The LWSWG website: the title Leisure Walking Systems Working Group beside an illustration of people walking" width="720"></p>
 
-<p align="center"> <a href="https://lwswg.jwilliams.science">[Website]</a> - <a href="https://github.com/jwilliamsresearch/LWSWG/">[GitHub]</a></p>
+# Leisure Walking Systems Working Group (LWSWG)
 
-<h2 align="center">Discussing best practices and opportunities for representing place in leisure walking systems.</h2>
+> **Final version.** This project is complete and had its final update in December 2026. It was made during a role at the University of Nottingham that has now ended, so it is no longer updated or supported.
 
-The Leisure Walking Systems Working Group (LWSWG) is an effort to understand the challenges in shared and interoperable representations of place in leisure walking systems. Working towards a group of leisure walking researchers and practitioners interested in better representing place in leisure walking systems. The group seeks to draw members from private, public, and third sector organisations to form a new understanding of leisure walking applications and applicable challenges.
+**Website: [jameswil.com/lwswg](https://jameswil.com/lwswg/)**
 
-### Acknowledgements 
+The working group looked at the challenges in shared and interoperable representations of place in leisure walking systems. It brought together researchers, developers and practitioners, and published open guides on recommendation, routing, place, evaluation and design, with a planning checklist.
+
+## This repository
+
+It holds the website as it stands at jameswil.com. The pages are plain HTML and can be opened from `index.html`. `shared/` has the fonts and icons.
+
+Jameswil Sans and Jameswil Mono are copyright James Williams. The other libraries and their licences are listed in [imports/sources.md](imports/sources.md).
+
+## Acknowledgements
 
 This activity was supported by the Horizon CDT Impact Grant, made possible through funding from the Engineering and Physical Sciences Research Council (EPSRC) [grant number EP/S023305/1].
 
-Initial organisation and set-up by James Williams, through the Horizon CDT Impact Grant.
+Initial organisation and set-up by [James Williams](https://jameswil.com/), through the Horizon CDT Impact Grant.

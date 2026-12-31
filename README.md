@@ -10,7 +10,7 @@ The working group looked at the challenges in shared and interoperable represent
 
 ## This repository
 
-It holds the website as it stands at jameswil.com. The pages are plain HTML and can be opened from `index.html`. `shared/` has the fonts and icons.
+It holds the website as it stands at jameswil.com. The pages are plain HTML and can be opened from `index.html`. `shared/` has the fonts and icons. `docs/` only forwards the old github.io address to jameswil.com, and is what GitHub Pages serves.
 
 Jameswil Sans and Jameswil Mono are copyright James Williams. The other libraries and their licences are listed in [imports/sources.md](imports/sources.md).
 

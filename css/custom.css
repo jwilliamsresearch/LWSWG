@@ -1,0 +1,432 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css");
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+Pro:wght@400;600&display=swap');
+
+:root {
+    --primary-color: #2c5234;
+    --secondary-color: #6ce2a7;
+    --accent-color: #1a3f21;
+    --light-gray: #f8f9fa;
+    --medium-gray: #6c757d;
+    --dark-gray: #343a40;
+    --text-color: #212529;
+    --border-radius: 8px;
+    --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+
+body {
+    margin-top: 90px;
+    background-color: #ffffff;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Source Serif Pro', Georgia, serif;
+    font-weight: 600;
+}
+
+.card,
+.btn,
+.dropdown-menu,
+.navbar-toggler,
+.form-control,
+.form-select {
+    border-radius: var(--border-radius) !important;
+}
+
+/* Remove border radius from specific elements */
+.navbar,
+.dropdown-divider,
+hr {
+    border-radius: 0 !important;
+}
+
+#main-header {
+    background-color: #6ce2a7;
+    background-image: url("../images/background2.png");
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+}
+
+/* 
+ * Background variants for different sections or themes
+ * 
+ * To change the background for any documentation page:
+ * 1. Add the appropriate class to the #main-header div
+ * 2. Available classes:
+ *    - bg-forest: Forest path with wildflowers (background2.png)
+ *    - bg-park: People walking in park (background3.png) 
+ *    - bg-urban: Cityscape with walking path (background4.png)
+ *    - bg-city-park: Urban park with skyline (background5.png)
+ *    - bg-original: Original background (background.jpg)
+ * 
+ * To add new backgrounds:
+ * 1. Add the image to the /images/ directory
+ * 2. Add a new CSS class below following the pattern
+ * 3. Update this comment with the new class name
+ */
+#main-header.bg-forest {
+    background-image: url("../images/background2.png");
+}
+
+#main-header.bg-park {
+    background-image: url("../images/background3.png");
+}
+
+#main-header.bg-urban {
+    background-image: url("../images/background4.png");
+}
+
+#main-header.bg-original {
+    background-image: url("../images/background.jpg");
+}
+
+/* Additional background options */
+#main-header.bg-city-park {
+    background-image: url("../images/background5.png");
+}
+
+/* Future expandable background system */
+#main-header.bg-custom-1 {
+    background-image: url("../images/background6.png");
+}
+
+#main-header.bg-custom-2 {
+    background-image: url("../images/background7.png");
+}
+
+#main-header.bg-custom-3 {
+    background-image: url("../images/background8.png");
+}
+
+#main-header #main-logo {
+    width: 800px;
+}
+
+.col-md-4 #main-logo {
+    border-right: 2px solid white;
+    padding-right: 8px;
+}
+
+.bg-dark-transparent {
+    background-color: rgba(18, 18, 18, 0.8);
+
+}
+
+.card {
+    border: none;
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+main {
+    margin-top: -40px;
+    margin-bottom: 40px;
+}
+
+p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+h2 {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+}
+
+h3 {
+    margin: 0;
+    font-weight: 600;
+}
+
+h4 {
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+nav {
+    min-height: 90px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+nav .nav-item,
+nav .nav-link {
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    transition: var(--transition);
+}
+
+nav .nav-link:hover {
+    color: var(--secondary-color) !important;
+}
+
+nav .dropdown-item {
+    text-transform: none;
+    font-weight: 400;
+    transition: var(--transition);
+}
+
+nav .dropdown-item:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.btn {
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: var(--transition);
+    border: 2px solid transparent;
+}
+
+.btn-outline-success {
+    border-color: var(--secondary-color);
+    color: var(--secondary-color);
+}
+
+.btn-outline-success:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: var(--primary-color);
+    transform: translateY(-1px);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-danger:hover {
+    transform: translateY(-1px);
+}
+
+footer {
+    background: linear-gradient(135deg, var(--dark-gray) 0%, var(--primary-color) 100%);
+}
+
+/* Mega Menu Dropdown Navigation */
+@media (min-width: 992px) {
+    .navbar-expand-lg .navbar-nav .dropdown-menu {
+        position: fixed;
+    }
+}
+
+.navbar-nav .dropdown-menu {
+    position: static;
+}
+
+.dropdown-menu.show {
+    display: block;
+}
+
+.dropdown-menu[data-bs-popper] {
+    top: 100%;
+    left: 0;
+    margin-top: var(--bs-dropdown-spacer);
+}
+
+.mega-menu-dropdown {
+    width: 1320px;
+    max-width: 90vw;
+    padding: 6px;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    margin: 0 !important;
+    border: none;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    background: #fff;
+}
+
+.mega-menu-row {
+    display: grid;
+    gap: 15px;
+}
+
+/* Grid for Research Hub (5 columns) */
+#researchHubDropdown+.mega-menu-dropdown .mega-menu-row {
+    grid-template-columns: 220px repeat(4, 1fr);
+}
+
+/* Grid for Impact Outputs (3 columns) */
+#impactOutputsDropdown+.mega-menu-dropdown .mega-menu-row {
+    grid-template-columns: 220px repeat(2, 1fr);
+}
+
+.mega-menu-col-visual-dropdown {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1a73e8 0%, #34a853 100%);
+    color: white;
+    border-radius: 8px;
+    padding: 15px;
+    min-height: 260px;
+}
+
+.research-hub-link {
+    text-decoration: none;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.research-hub-link:hover {
+    color: white;
+    text-decoration: none;
+}
+
+.mega-menu-col-visual-dropdown h2 {
+    margin: 0;
+    font-size: 22px;
+    color: white;
+}
+
+.mega-menu-col-visual-dropdown p {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+    max-width: 220px;
+}
+
+.mega-menu-col-dropdown {}
+
+.mega-menu-dropdown .mega-menu-header {
+    color: white;
+    padding: 12px 15px;
+    border-radius: 6px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    font-size: 14px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.mega-menu-dropdown .mega-menu-header.leisure-walking {
+    background: linear-gradient(90deg, #1a73e8, #4285f4);
+    color: white;
+}
+
+.mega-menu-dropdown .mega-menu-header.place-walking {
+    background: linear-gradient(90deg, #34a853, #66bb6a);
+    color: white;
+}
+
+.mega-menu-dropdown .mega-menu-header.methods-evaluation {
+    background: linear-gradient(90deg, #ff9800, #ffb74d);
+    color: white;
+}
+
+.mega-menu-dropdown .mega-menu-header.design {
+    background: linear-gradient(90deg, #e91e63, #f06292);
+    color: white;
+}
+
+.mega-menu-dropdown .mega-menu-header.resources {
+    background: linear-gradient(90deg, #9c27b0, #ba68c8);
+    color: white;
+}
+
+.mega-menu-dropdown .mega-menu-header.outputs {
+    background: linear-gradient(90deg, #607d8b, #90a4ae);
+    color: white;
+}
+
+.mega-menu-dropdown .mega-menu-header.resources-alt {
+    background: linear-gradient(90deg, #795548, #a1887f);
+    color: white;
+}
+
+.mega-menu-dropdown ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.mega-menu-dropdown ul li {
+    margin-bottom: 5px;
+}
+
+.mega-menu-dropdown ul li a {
+    color: #333;
+    text-decoration: none;
+    font-size: 13px;
+    padding: 8px 10px;
+    display: block;
+    line-height: 1.3;
+    border-radius: 6px;
+    text-align: center;
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+.mega-menu-dropdown ul li a:hover {
+    background-color: #f0f0f0;
+    color: #1a73e8;
+    text-decoration: none;
+}
+
+/* Responsive adjustments for mega menu dropdown */
+@media (max-width: 1200px) {
+    .mega-menu-dropdown {
+        width: 90vw;
+        max-width: 900px;
+    }
+}
+
+@media (max-width: 992px) {
+    .mega-menu-dropdown {
+        width: 95vw;
+        padding: 6px;
+    }
+
+    .mega-menu-row {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .mega-menu-col-dropdown {
+        flex: 1 1 calc(50% - 10px);
+        min-width: 200px;
+        max-width: none;
+    }
+
+    .mega-menu-col-visual-dropdown {
+        flex: 1 1 100%;
+        min-height: 120px;
+    }
+}
+
+@media (max-width: 768px) {
+    .mega-menu-row {
+        flex-direction: column;
+    }
+
+    .mega-menu-col-dropdown {
+        flex: none;
+        max-width: none;
+    }
+}
